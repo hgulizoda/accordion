@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Accordion</title>
+    <link rel="icon" type="image/png" href="./icons/accordion.png" />
+    <link rel="stylesheet" href="./sass/style.css" />
+  </head>
+  <body>
+    <div class="modal">
+      <div class="modal-box">
+        <h2>New FAQ</h2>
+        <form class="form">
+          <div class="input-group">
+            <label for="question-input">Question:</label>
+            <input
+              type="text"
+              placeholder="Enter the question..."
+              id="question"
+              name="question"
+            />
+          </div>
+          <div class="input-group">
+            <label for="answer">Answer</label>
+            <textarea
+              type="text"
+              placeholder="Type in the answer..."
+              id="answer"
+              name="answer"
+            ></textarea>
+          </div>
+          <button type="submit" id="submit">Add</button>
+        </form>
+      </div>
+    </div>
+
+    <main class="container">
+      <h1>Frequently asked questions</h1>
+      <div class="top">
+        <div class="top-right">
+          <div class="top-right_search">
+            <img src="./icons/search (1).png" alt="" />
+            <input type="text" placeholder="Search..." id="search" />
+          </div>
+          <div class="top-right_checkbox">
+            <input type="checkbox" />
+            <label for="checkbox">Sort alphabetically</label>
+          </div>
+        </div>
+        <div class="top-left">
+          <button class="layout">
+            <img src="./icons/view-list.png" alt="" />
+          </button>
+          <button class="add-btn"><span>+</span>Add</button>
+        </div>
+      </div>
+      <div class="boxes">
+        <h2 class="no-info">No questions yet!</h2>
+        <div class="loader">
+          <img src="./icons/loading (1).png" alt="" />
+          <p>Loading...</p>
+        </div>
+      </div>
+    </main>
+    <script src="./app.js"></script>
+  </body>
+</html>

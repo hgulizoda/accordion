@@ -1,0 +1,266 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+* button {
+  cursor: pointer;
+  transition: all 0.3s;
+}
+* button:active {
+  transform: scale(1.1);
+}
+
+html {
+  font-size: 10px;
+}
+@media (max-width: 1200px) {
+  html {
+    font-size: 8px;
+  }
+}
+@media (max-width: 768px) {
+  html {
+    font-size: 6px;
+  }
+}
+@media (max-width: 400px) {
+  html {
+    font-size: 5px;
+  }
+}
+
+body {
+  width: 100%;
+  height: 100%;
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: #fffdf8;
+}
+body .container {
+  max-width: 1200px;
+  margin-inline: auto;
+}
+@media (max-width: 1200px) {
+  body .container {
+    width: 90%;
+  }
+}
+body .modal {
+  background-color: rgba(128, 128, 128, 0.619);
+  height: 100vh;
+  width: 100vw;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: absolute;
+  transform: translateY(-200vh);
+}
+body .modal-box {
+  background-color: white;
+  padding: 2rem 3rem;
+  border-radius: 8px;
+  width: 40%;
+  aspect-ratio: 3/2;
+  transition: all 0.5s ease;
+  background-color: #fffdf8;
+  transform: translateY(-200vh);
+}
+body .modal-box h2 {
+  font-size: 4rem;
+  color: rgb(72, 71, 71);
+}
+body .modal-box form {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+  margin-top: 3rem;
+}
+body .modal-box form .input-group {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+body .modal-box form .input-group label {
+  font-size: 1.6rem;
+  color: gray;
+}
+body .modal-box form .input-group input,
+body .modal-box form .input-group textarea {
+  padding: 1rem 2rem;
+  border-radius: 8px;
+  border: 1px solid rgba(128, 128, 128, 0.619);
+  outline: none;
+  background-color: rgba(128, 128, 0, 0.08);
+}
+body .modal-box form button {
+  padding: 1rem;
+  border-radius: 8px;
+  border: none;
+  outline: none;
+  margin-top: 3rem;
+  background-color: rgba(61, 133, 77, 0.8235294118);
+  color: white;
+}
+body .modal.open {
+  transform: translateY(0);
+}
+body .modal.open .modal-box {
+  transform: translateY(0);
+}
+body main h1 {
+  padding-top: 5rem;
+  text-align: center;
+  font-size: 4rem;
+  color: rgb(70, 70, 70);
+}
+body main .top {
+  margin-block: 5rem 3rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+body main .top img {
+  width: 2rem;
+}
+body main .top-right {
+  display: flex;
+  align-items: center;
+  gap: 2rem;
+}
+body main .top-right_search {
+  display: flex;
+  align-items: center;
+  padding: 0.5rem 1rem;
+  border: 1px solid rgba(128, 128, 128, 0.619);
+  border-radius: 8px;
+  gap: 1rem;
+}
+body main .top-right_search input {
+  border: none;
+  outline: none;
+}
+body main .top-right_checkbox {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+body main .top-right_checkbox label {
+  font-size: 1.6rem;
+}
+body main .top-right_checkbox input {
+  width: 1.5rem;
+}
+body main .top-left {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+body main .top-left button {
+  background-color: transparent;
+  border: none;
+  outline: none;
+}
+body main .top-left button img {
+  width: 3rem;
+}
+body main .top-left button:last-child {
+  padding: 0.8rem 3rem;
+  background-color: rgba(61, 133, 77, 0.8235294118);
+  border-radius: 8px;
+  color: white;
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  font-size: 1.6rem;
+}
+body main .top-left button:last-child span {
+  font-weight: bold;
+  font-size: 2rem;
+}
+body main .boxes .no-info {
+  text-align: center;
+  margin-top: 10rem;
+  font-size: 4rem;
+  color: rgba(128, 128, 128, 0.619);
+  display: none;
+}
+body main .boxes .loader {
+  text-align: center;
+  margin-top: 10rem;
+  display: none;
+}
+body main .boxes .loader img {
+  width: 5rem;
+  animation-name: loader;
+  animation-timing-function: linear;
+  animation-duration: 1s;
+  animation-iteration-count: infinite;
+}
+body main .boxes .loader p {
+  font-size: 2rem;
+  margin-top: 2rem;
+}
+body main .boxes-box {
+  background-color: rgba(128, 128, 0, 0.18);
+  padding: 2rem 2rem;
+  border-radius: 8px;
+  border: 1px dashed olive;
+  width: 70%;
+  justify-self: center;
+  margin-block: 1rem;
+}
+body main .boxes-box_top {
+  display: flex;
+  justify-content: space-between;
+}
+body main .boxes-box_top h3 {
+  font-size: 2rem;
+}
+body main .boxes-box_top .buttons {
+  display: flex;
+  gap: 1rem;
+}
+body main .boxes-box_top .buttons img {
+  width: 2.5rem;
+}
+body main .boxes-box_top .buttons button {
+  background-color: transparent;
+  border: none;
+}
+body main .boxes-box_top .buttons button:last-child img {
+  width: 1.5rem;
+  transform: rotate(-90deg);
+  margin-left: 3rem;
+  margin-right: 1rem;
+}
+body main .boxes-box_top .buttons button:last-child.show img {
+  transform: rotate(0deg);
+}
+body main .boxes-box .answer {
+  font-size: 1.4rem;
+  line-height: 150%;
+  padding-block: 2rem 1rem;
+  border-top: 1px solid rgba(128, 128, 128, 0.619);
+  margin-top: 2rem;
+}
+body main .boxes.grid {
+  display: flex;
+  flex-direction: row;
+  gap: 2rem;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+body main .boxes.grid .boxes-box {
+  width: 40%;
+  height: 100%;
+}
+
+@keyframes loader {
+  0% {
+    transform: rotate(0);
+  }
+  100% {
+    transform: rotate(360deg);
+  }
+}/*# sourceMappingURL=style.css.map */
